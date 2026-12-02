@@ -1295,7 +1295,7 @@ Wikipedia: <https://en.wikipedia.org/wiki/Legend_of_the_Red_Dragon>
 
 An ascii railroad simulator in Java
 
-Website: <https://github.com/antoniovazquezaraujo/LeTrain> ⭐ 50 | 🐛 49 | 🌐 Java | 📅 2026-11-13
+Website: <https://github.com/antoniovazquezaraujo/LeTrain> ⭐ 49 | 🐛 49 | 🌐 Java | 📅 2026-11-13
 
 ### lights
 
@@ -1345,7 +1345,7 @@ a train simulator consisting of creating tracks and stations
 along a virtually infinite map, and creating trains and
 earning money by carrying passengers between them.
 
-Website: <https://github.com/antoniovazquezaraujo/LeTrain> ⭐ 50 | 🐛 49 | 🌐 Java | 📅 2026-11-13
+Website: <https://github.com/antoniovazquezaraujo/LeTrain> ⭐ 49 | 🐛 49 | 🌐 Java | 📅 2026-11-13
 
 ### Let it Ride
 
@@ -1834,7 +1834,7 @@ Website: <https://github.com/nanochess/pillman> ⭐ 320 | 🐛 2 | 🌐 Assembly
 
 is game in Assembly that works without OS.
 
-Website: <https://github.com/tsoding/pinpog> ⭐ 702 | 🐛 4 | 🌐 Assembly | 📅 2021-08-27
+Website: <https://github.com/tsoding/pinpog> ⭐ 701 | 🐛 4 | 🌐 Assembly | 📅 2021-08-27
 
 ### pinochle
 
@@ -2331,7 +2331,7 @@ Website: <https://www.mipmip.org/C_games/>
 
 is a chess engine in 111 lines of code.
 
-Website: <https://github.com/thomasahle/sunfish> ⭐ 3,319 | 🐛 4 | 🌐 Python | 📅 2026-08-27
+Website: <https://github.com/thomasahle/sunfish> ⭐ 3,320 | 🐛 4 | 🌐 Python | 📅 2026-08-27
 
 ### taipan
 
@@ -2903,10 +2903,10 @@ Website: <https://github.com/DriftingOtter/Typr> ⭐ 8 | 🐛 0 | 🌐 Python | 
 
 a port of Adrian Siekierka’s source code reconstruction of ZZT to Go.
 
-Website: <https://github.com/benhoyt/zztgo> ⭐ 29 | 🐛 2 | 🌐 Go | 📅 2020-06-06
+Website: <https://github.com/benhoyt/zztgo> ⭐ 30 | 🐛 2 | 🌐 Go | 📅 2020-06-06
 
 Wikipedia: <https://en.wikipedia.org/wiki/ZZT>
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

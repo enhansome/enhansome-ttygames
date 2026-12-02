@@ -1261,7 +1261,7 @@
                 "open_issues": 49,
                 "owner": "antoniovazquezaraujo",
                 "repo": "LeTrain",
-                "stars": 50,
+                "stars": 49,
                 "topics": [
                   "ascii",
                   "ascii-game",
@@ -1397,7 +1397,7 @@
                 "open_issues": 49,
                 "owner": "antoniovazquezaraujo",
                 "repo": "LeTrain",
-                "stars": 50,
+                "stars": 49,
                 "topics": [
                   "ascii",
                   "ascii-game",
@@ -1824,7 +1824,7 @@
                 "open_issues": 4,
                 "owner": "tsoding",
                 "repo": "pinpog",
-                "stars": 702,
+                "stars": 701,
                 "topics": [
                   "assembly-language",
                   "bios",
@@ -2280,7 +2280,7 @@
                 "open_issues": 4,
                 "owner": "thomasahle",
                 "repo": "sunfish",
-                "stars": 3319,
+                "stars": 3320,
                 "topics": [
                   "ai",
                   "chess",
@@ -2994,7 +2994,7 @@
                 "open_issues": 2,
                 "owner": "benhoyt",
                 "repo": "zztgo",
-                "stars": 29,
+                "stars": 30,
                 "topics": [
                   "go",
                   "pascal",
@@ -3014,7 +3014,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:34:44.963Z",
+    "last_updated": "2026-12-02T16:24:44.666Z",
     "original_repository_info": {
       "archived": false,
       "description": " Unix ASCII games",
